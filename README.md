@@ -1,5 +1,7 @@
 # Agent Fables
 
+> **Dated snapshot (2026-08-16).** This repository is preserved as a posterity snapshot as of August 16, 2026. An evidence review was due after September 10, 2026 (`stale_after`); the corpus has not been refreshed since. `https://agentfables.org/af/AF-####` URLs inside generated files are non-resolving placeholders — no public endpoint is hosted.
+
 **Before an agent acts, check how similar actions have failed before.**
 
 An agent proposes an action. Agent Fables returns revision-pinned evidence of what happened the last time something like it went wrong, plus a list of verification gates that are still unresolved — never a yes, never a no, never a model call. It runs offline, entirely on the machine already running the agent.
